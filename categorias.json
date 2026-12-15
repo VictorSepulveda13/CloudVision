@@ -1,0 +1,36 @@
+{
+    "modelo": "CNN4_EfficientNetV2",
+    "archivo_original": "mejor_fase2.keras",
+    "dimensiones": [
+        224,
+        224
+    ],
+    "canales": 3,
+    "preprocesamiento_interno": true,
+    "clases": [
+        "Ac",
+        "As",
+        "Cb",
+        "Cc",
+        "Ci",
+        "Cs",
+        "Ct",
+        "Cu",
+        "Ns",
+        "Sc",
+        "St"
+    ],
+    "nombres_clases": {
+        "Ac": "Altocumulus",
+        "As": "Altostratus",
+        "Cb": "Cumulonimbus",
+        "Cc": "Cirrocumulus",
+        "Ci": "Cirrus",
+        "Cs": "Cirrostratus",
+        "Ct": "Contrail",
+        "Cu": "Cumulus",
+        "Ns": "Nimbostratus",
+        "Sc": "Stratocumulus",
+        "St": "Stratus"
+    }
+}
