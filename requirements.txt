@@ -1,5 +1,5 @@
-streamlit==1.68.0
+streamlit
 tensorflow-cpu==2.21.0
-keras==3.15.1
 numpy
 Pillow
+protobuf>=6.31.1,<8
